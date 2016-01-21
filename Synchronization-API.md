@@ -1,4 +1,4 @@
-This document specifies how a ØMQ client can keep its own database of transactions up-to-date with respect to an instance of Haskoin Server.
+This document specifies how a ØMQ client can keep its own database of transactions up-to-date with respect to an instance of Haskoin Wallet.
 
 ## Use Case
 
