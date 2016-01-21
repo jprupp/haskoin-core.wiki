@@ -1,10 +1,6 @@
 # Synchronization API
 
-This document specifies how a ØMQ client can keep its own database of transactions up-to-date with respect to an instance of Haskoin Wallet.
-
-## Use Case
-
-A client of Haskoin Wallet wants to keep wallet transactions updated. The client needs to know about new transactions and blocks that confirm (or unconfirm) existing transactions.
+This API is for a ØMQ client to keep its accounting of transactions in sync against an instance of Haskoin Wallet.
 
 ## Implementation
 
