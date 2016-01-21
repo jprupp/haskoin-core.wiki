@@ -1,7 +1,3 @@
-This document describes the synchronization API as it will be supported by Haskoin in the near future.
-
-# Synchronizing Transactions with Haskoin Server
-
 This document specifies how a ØMQ client can keep its own database of transactions up-to-date with respect to an instance of Haskoin Server.
 
 ## Use Case
