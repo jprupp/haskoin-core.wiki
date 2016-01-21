@@ -1,8 +1,8 @@
 This API is for a ØMQ client to keep its accounting of transactions in sync against an instance of Haskoin Wallet.
 
-# Implementation
+## Implementation
 
-## Data Structures Kept By Client
+### Data Structures Kept By Client
 
 The client must keep these mappings as a minimum:
 
@@ -13,11 +13,11 @@ The client must keep these mappings as a minimum:
 
 Optionally, the client may want to keep information on blockchain forks as it encounters them, or a list of transactions deemed dead.
 
-## Synchronization Process
+### Synchronization Process
 
 Client sends a synchronization request including its best block hash (TODO: correct encoding):
 
-### Synchronization Request
+#### Synchronization Request
 
 ```json
 {
@@ -31,7 +31,7 @@ If the client has not synchronized before, the block hash should be null. This w
 The server will reply with a JSON object containing a list of blocks and transaction hashes that will build on the client chain. If the client’s best block is no longer on the main chain, the server will attempt to locate the
 pivot point and send all blocks from that one. Else the server will just send the latest 2000 blocks hoping for the client to find one anchored to its version of the chain.
 
-### Synchronization Response
+#### Synchronization Response
 
 ```json
 {
@@ -57,7 +57,7 @@ When synchronizing, a client must keep all its mappings up-to-date.
 
 When a client does not know about a transaction, it should request it via a general transaction request.
 
-### Transaction Request
+#### Transaction Request
 
 ```json
 {
@@ -66,7 +66,7 @@ When a client does not know about a transaction, it should request it via a gene
 }
 ```
 
-### Transaction Response
+#### Transaction Response
 
 ```json
 {
@@ -87,7 +87,7 @@ Transaction status can be "building", "pending" or "dead".
 
 A client may want to request all unconfirmed transactions after done:
 
-### Mempool Synchronization Request
+#### Mempool Synchronization Request
 
 ```json
 {
@@ -96,7 +96,7 @@ A client may want to request all unconfirmed transactions after done:
 }
 ```
 
-### Mempool Synchronization Response
+#### Mempool Synchronization Response
 
 ```json
 {
