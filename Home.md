@@ -1,3 +1,1 @@
-Documents:
-
-Synchronization API: API calls to synchronize external transaction database against an instance of Haskoin Wallet.
+[Synchronization API](https://github.com/haskoin/haskoin/wiki/Synchronization-API): Synchronize external transaction database against an instance of Haskoin Wallet.
