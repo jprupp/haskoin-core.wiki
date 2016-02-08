@@ -73,25 +73,25 @@ When a client does not know about a transaction, it should request it via a gene
     "status": "building",
     "confirmations": 1,
     "nosighash": "baddcafe",
-    "fee": 0.0001,
+    "fee": 10000,
     "accounts": {
-      "account1": 3.4482,
-      "account2": -3.4483
+      "account1": 344820000,
+      "account2": -344830000
     },
     "inputs": [
       {
         "address": "1account2Address",
-        "amount": 3.5033
+        "amount": 350330000
       }
     ],
     "outputs": [
       {
         "address": "1account1Address",
-        "amount": 3.4482
+        "amount": 344820000
       },
       {
         "address": "1account2Change",
-        "amount": 0.055
+        "amount": 5500000
       },
       {
         "address": null,
