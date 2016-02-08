@@ -94,7 +94,7 @@ When a client does not know about a transaction, it should request it via a gene
         "amount": 0.055
       },
       {
-        "address" null,
+        "address": null,
         "amount": 0
       }
     ]
